@@ -50,6 +50,7 @@
 
     return path.find(function (item) {
       if (!(item instanceof Element)) return false;
+      if (item.closest(".dzx-contact")) return false;
       if (!item.matches(emailTextSelector)) return false;
 
       var text = normalizeText(item.textContent || '');
@@ -63,7 +64,8 @@
     event.preventDefault();
     event.stopPropagation();
     if (typeof event.stopImmediatePropagation === 'function') event.stopImmediatePropagation();
-    window.location.href = mailtoUrl;
+    if (window.dzignexContact) window.dzignexContact.open();
+    else window.location.href = mailtoUrl;
   };
 
   document.addEventListener('click', openEmailComposer, true);
