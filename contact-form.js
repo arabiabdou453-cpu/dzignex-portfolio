@@ -7,7 +7,7 @@
   var ENDPOINT = 'https://yesgsranbmgqijraxjqs.supabase.co/rest/v1/rpc/submit_lead';
   var PUBLIC_KEY = 'sb_publishable_0kCEtRuwlQElviSetZksGQ_BLZqUshQ';
   var EMAIL = 'hello@dzignex.me';
-  var SERVICES = [['branding', 'Branding & logo'], ['design', 'Graphic design'], ['web', 'Website'], ['social_media', 'Social media'], ['video', 'Motion & video'], ['other', 'Something else']];
+  var SERVICES = [['branding', 'Branding & Visual Identity'], ['packaging', 'Packaging Design'], ['social_media', 'Social Media & Content Creation'], ['web', 'Website Building'], ['video', 'Motion & Video Editing']];
 
   var css = [
     '.dzx-contact-fab{position:fixed;right:22px;bottom:22px;z-index:2147483000;display:flex;align-items:center;gap:8px;padding:11px 18px;border:1px solid #ffffff59;border-radius:999px;background:#1d1d1fd9;color:#fff;font:600 14px/1 Inter,system-ui,sans-serif;cursor:pointer;backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);box-shadow:0 12px 30px -10px #0000008c;transition:transform .2s cubic-bezier(.22,1,.36,1)}',
